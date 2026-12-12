@@ -76,6 +76,7 @@
 - [[layered-architecture-comprehensive]] — Layered Architecture Comprehensive
 - [[layered-architecture-concept-deep-dive]] — Layered Architecture Deep Dive
 - [[msa-shared-database-antipattern]] — MSA에서 N개 MS가 DB를 공유하는 Shared Database 패턴 (안티패턴 여부, Database per Service와 트레이드오프, Strangler Fig 전환기 정당화 조건, Saga/CQRS 완화책)
+- [[place-data-sourcing-and-lifecycle]] — 가게 정보를 쓰는 서비스의 데이터 설계 (공공 상가 데이터·영업 신고 기록·지도 검색 결과의 저장 가능 여부, 자체 고유 번호, 분기 갱신 맞추기, 지우지 않고 상태 표시, 이용자 임시 등록과 관리자 합치기, 출처에 없는 속성을 이름 표로 판정, 카페 실측 숫자와 새 업종 점검표)
 - [[rate-limit-and-client-ip]] — Rate-Limit 설계 & 클라이언트 IP 추출 종합 (재전송 쿨다운·이메일/IP 한도·Resend fallback, XFF 위조 방어·"오른쪽에서 N번째" 규칙·Vercel x-real-ip 우선·IPv6 /64·헬퍼 함수)
 - [[restful-architecture-concept-deep-dive]] — RESTful Architecture Deep Dive
 - [[temporal-workflow-orchestration-comprehensive]] — Temporal 워크플로우 오케스트레이션 엔진 완전 정리 (Durable Execution, SAGA Orchestration/Process Manager, 보상 트랜잭션, Workflow ID·Persistence, Task Queue vs 외부 브로커, 비동기 Activity 완료, Heartbeat 4대 목적, 동기/비동기 결합도 트레이드오프, 배달 서비스 Python 종합 예제)
@@ -277,6 +278,7 @@
   - [[klarna-lessons]] — ⚠️ 반면교사: "AI로 700명 대체"→재고용 역전, 안티패턴 8가지 (11 출처)
 - [[evaluation-criteria-priority-frameworks]] — "필수(Blocker)/핵심(Major)/참고(Minor)" 평가기준 표현의 기원과 정식 대응 프레임워크(MoSCoW, RFC 2119, Weighted Decision Matrix, 벤더 평가 스코어카드) 조사
 - [[4th-5th-industrial-revolution-deep-research]] — 4/5차 산업혁명 Deep Research
+- [[kang-ai-money-war-factcheck]] — 『AI 머니 전쟁』 저자 강정수 인터뷰(지식인초대석 EP.194, 2026-11-24 촬영) 팩트체크를 책 목차(1~10장·부록)로 엮음. 사실 주장 54개를 SEC 공시·정부 통계·주요 언론으로 검증(정확 9·대체로 정확 23·절반 14·대체로 부정확 4·부정확 2·판정 불가 1·제외 1, 전 주장 5곳 이상 자료·52개는 독립 출처 5곳 이상), IFCN·PolitiFact 기반 판정 척도, 반대 검토와 원본 음성 재확인(자막 H100→Hut 8 등), 출판사 지원 영상·5인 공저·"4개 시계" 불일치
 - [[kick-cafe-research-detail]] — KICK 카페 리서치 상세 보고서
 - [[kick-market-factcheck-report]] — KICK 시장 팩트체크 리포트
 - [[00-synthesis]] — KICK 7개 리포트 종합 분석
